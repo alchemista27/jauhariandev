@@ -151,7 +151,7 @@ export const projects = [
   },
   {
     title: 'JauharPOS',
-    image: '/images/jauharpos.svg',
+    image: '/images/jauharpos-collage.webp',
     alt: 'JauharPOS',
     category: 'Point of Sale',
     description: 'A web-based point of sale application for managing stock, SKUs, and sales reports.',
