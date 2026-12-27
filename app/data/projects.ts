@@ -159,5 +159,16 @@ export const projects = [
     label: 'Live Demo',
     repoHref: 'https://github.com/alchemista27/jauharpos',
     number: '16'
+  },
+  {
+    title: 'JInventori',
+    image: '/images/jinventori.svg',
+    alt: 'JInventori',
+    category: 'Inventory Management',
+    description: 'A web-based inventory management system for tracking warehouse stock and deliveries.',
+    href: 'https://jinventori.vercel.app',
+    label: 'Live Demo',
+    repoHref: 'https://github.com/alchemista27/jinventori',
+    number: '17'
   }
 ]

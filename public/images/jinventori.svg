@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="JInventori">
+  <rect width="960" height="540" fill="#f1f0eb"/>
+  <g fill="none" stroke="#244c3f" stroke-width="9" stroke-linejoin="round">
+    <path d="M310 225l170-90 170 90v180l-170 90-170-90z"/>
+    <path d="M310 225l170 90 170-90M480 315v180M390 180l170 90"/>
+  </g>
+  <text x="480" y="90" text-anchor="middle" fill="#244c3f" font-family="sans-serif" font-weight="700" font-size="42">JInventori</text>
+</svg>
