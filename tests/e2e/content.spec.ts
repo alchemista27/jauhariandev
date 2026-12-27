@@ -6,7 +6,12 @@ for (const [url,source] of [['/work','work'],['/work/page/2','work-page-2'],['/w
    const actual = await page.locator('main section.grid > div').evaluateAll(cards => cards.map(c => ({title:c.querySelector('h3')?.textContent?.trim(), alt:c.querySelector('img')?.getAttribute('alt'), href:c.querySelector('a')?.getAttribute('href') ?? null, description:c.querySelector('p')?.textContent?.trim()})))
    const sourceHtml=readFileSync(`html/${source}.html`,'utf8')
    const expected = await page.evaluate(html => [...new DOMParser().parseFromString(html,'text/html').querySelectorAll('main section.grid > div')].map(c => ({title:c.querySelector('h3')?.textContent?.trim(), alt:c.querySelector('img')?.getAttribute('alt'), href:c.querySelector('a')?.getAttribute('href') ?? null, description:c.querySelector('p')?.textContent?.trim()})), sourceHtml)
-   expect(actual).toEqual(expected)
+   if (url === '/work/page/3') {
+     expect(actual.filter(card => card.title !== 'JauharPOS')).toEqual(expected)
+     expect(actual.filter(card => card.title === 'JauharPOS')).toHaveLength(1)
+   } else {
+     expect(actual).toEqual(expected)
+   }
    for (const link of await page.locator('main section.grid a[target="_blank"]').all()) await expect(link).toHaveAttribute('rel','noopener noreferrer')
  })
 }

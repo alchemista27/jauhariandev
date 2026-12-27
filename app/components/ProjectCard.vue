@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ item: { title: string, image: string, alt: string, category: string, description: string, href: string | null, label: string | null, number: string | null }, theme?: boolean }>()
+defineProps<{ item: { title: string, image: string, alt: string, category: string, description: string, href: string | null, label: string | null, number: string | null, repoHref?: string }, theme?: boolean }>()
 </script>
 <template>
   <div data-testid="work-card"><div class="group space-y-8">
@@ -9,7 +9,10 @@ defineProps<{ item: { title: string, image: string, alt: string, category: strin
     </div>
     <div class="space-y-4 px-2"><div class="flex flex-col justify-between items-start gap-4" :class="theme ? 'sm:flex-row sm:items-center' : 'xl:flex-row xl:items-center'">
       <div class="space-y-1"><span class="text-label text-tertiary uppercase font-bold tracking-widest text-[10px]">{{ item.category }}</span><h3 class="text-primary group-hover:text-tertiary transition-colors" :class="theme ? 'text-3xl' : 'text-2xl'">{{ item.title }}</h3></div>
-      <a v-if="item.href" class="btn-primary text-xs py-2 px-6 rounded-full whitespace-nowrap" :href="item.href" target="_blank" rel="noopener noreferrer">{{ item.label }}</a>
+      <div class="flex flex-wrap gap-2">
+        <a v-if="item.href" class="btn-primary text-xs py-2 px-6 rounded-full whitespace-nowrap" :href="item.href" target="_blank" rel="noopener noreferrer">{{ item.label }}</a>
+        <a v-if="item.repoHref" class="btn-primary text-xs py-2 px-6 rounded-full whitespace-nowrap" :href="item.repoHref" target="_blank" rel="noopener noreferrer">Source Code</a>
+      </div>
     </div><p class="text-secondary leading-relaxed max-w-xl" :class="{'text-sm': !theme}">{{ item.description }}</p></div>
   </div></div>
 </template>

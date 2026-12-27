@@ -148,5 +148,16 @@ export const projects = [
     "href": "https://github.com/alchemista27/proprety-price-analysis-wpca",
     "label": "Launch Site",
     "number": "01"
+  },
+  {
+    title: 'JauharPOS',
+    image: '/images/jauharpos.svg',
+    alt: 'JauharPOS',
+    category: 'Point of Sale',
+    description: 'A web-based point of sale application for managing stock, SKUs, and sales reports.',
+    href: 'https://jauharpos.vercel.app',
+    label: 'Live Demo',
+    repoHref: 'https://github.com/alchemista27/jauharpos',
+    number: '16'
   }
 ]
