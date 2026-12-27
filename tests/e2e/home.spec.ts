@@ -1,4 +1,17 @@
 import { test, expect } from '@playwright/test'
+
+test('features Al Fida on home using its existing project data', async ({ page }) => {
+  await page.goto('/')
+  const section = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Featured Projects' }) })
+  const title = 'Sistem Informasi Manajemen Terintegrasi Al Fida'
+  const card = section.locator('a.group').filter({ has: page.getByRole('heading', { name: title, exact: true }) })
+  await expect(card).toHaveCount(1)
+  await expect(card).toHaveAttribute('href', 'https://auth.alfida.or.id')
+  await expect(card.getByRole('img', { name: title })).toHaveAttribute('src', '/images/alfida-collage.webp')
+  for (const name of ['JauharPOS', 'JInventori', 'Quantum Celebes']) {
+    await expect(section.getByRole('heading', { name, exact: true })).toBeVisible()
+  }
+})
 test('home shows heading and featured projects', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Crafting digital')
@@ -12,7 +25,7 @@ for (const [width, columns] of [[375, 1], [768, 2], [1440, 3]]) {
     await page.goto('/')
     const section = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Featured Projects' }) })
     const cards = section.locator('a.group')
-    await expect(cards).toHaveCount(3)
+    await expect(cards).toHaveCount(4)
     const boxes = await cards.evaluateAll(elements => elements.map(element => {
       const rect = element.getBoundingClientRect()
       const image = element.querySelector('img')!
@@ -28,7 +41,7 @@ test('featured projects highlight JauharPOS and JInventori using their existing 
   await page.goto('/')
   const section = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Featured Projects' }) })
   const cards = section.locator('a.group')
-  await expect(cards).toHaveCount(3)
+  await expect(cards).toHaveCount(4)
   for (const project of [
     { title: 'JauharPOS', href: 'https://jauharpos.vercel.app', image: '/images/jauharpos-collage.webp', description: 'A web-based point of sale application for managing stock, SKUs, and sales reports.' },
     { title: 'JInventori', href: 'https://jinventori.vercel.app', image: '/images/jinventori-collage.webp', description: 'A web-based inventory management system for tracking warehouse stock and deliveries.' },

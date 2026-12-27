@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { projects } from '~/data/projects'
 
-const featuredProjects = ['JauharPOS', 'JInventori', 'Quantum Celebes']
+const featuredProjects = ['JauharPOS', 'JInventori', 'Quantum Celebes', 'Sistem Informasi Manajemen Terintegrasi Al Fida']
   .map(title => projects.find(project => project.title === title)!)
 </script>
 

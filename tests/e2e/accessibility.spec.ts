@@ -18,7 +18,7 @@ for (const [path, name] of pages) {
   }
 }
 test('portfolio, themes and services retain archive counts', async ({page}) => {
- for (const [url,count] of [['/work',6],['/work/page/2',6],['/work/page/3',5],['/wordpress-themes',12],['/services',12]] as const) {
+ for (const [url,count] of [['/work',6],['/work/page/2',6],['/work/page/3',6],['/wordpress-themes',12],['/services',12]] as const) {
    await page.goto(url); await expect(page.locator('main img')).toHaveCount(count)
  }
 })

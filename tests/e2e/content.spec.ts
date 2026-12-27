@@ -7,7 +7,7 @@ for (const [url,source] of [['/work','work'],['/work/page/2','work-page-2'],['/w
    const sourceHtml=readFileSync(`html/${source}.html`,'utf8')
    const expected = await page.evaluate(html => [...new DOMParser().parseFromString(html,'text/html').querySelectorAll('main section.grid > div')].map(c => ({title:c.querySelector('h3')?.textContent?.trim(), alt:c.querySelector('img')?.getAttribute('alt'), href:c.querySelector('a')?.getAttribute('href') ?? null, description:c.querySelector('p')?.textContent?.trim()})), sourceHtml)
    if (url === '/work/page/3') {
-     const additions = ['JauharPOS', 'JInventori']
+     const additions = ['JauharPOS', 'JInventori', 'Sistem Informasi Manajemen Terintegrasi Al Fida']
      expect(actual.filter(card => !additions.includes(card.title ?? ''))).toEqual(expected)
      for (const title of additions) {
        expect(actual.filter(card => card.title === title)).toHaveLength(1)

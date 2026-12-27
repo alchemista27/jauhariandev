@@ -170,5 +170,16 @@ export const projects = [
     label: 'Live Demo',
     repoHref: 'https://github.com/alchemista27/jinventori',
     number: '17'
+  },
+  {
+    title: 'Sistem Informasi Manajemen Terintegrasi Al Fida',
+    image: '/images/alfida-collage.webp',
+    alt: 'Sistem Informasi Manajemen Terintegrasi Al Fida',
+    category: 'Integrated Information System',
+    description: 'Work programs, SPMB, personnel, attendance, finance, and Quran education (tahsin and tahfidz).',
+    href: 'https://auth.alfida.or.id',
+    label: 'Visit Product',
+    repoHref: 'https://github.com/alchemista27/siakad-alfida',
+    number: '18'
   }
 ]
