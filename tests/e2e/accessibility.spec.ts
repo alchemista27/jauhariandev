@@ -22,8 +22,28 @@ test('portfolio, themes and services retain archive counts', async ({page}) => {
    await page.goto(url); await expect(page.locator('main img')).toHaveCount(count)
  }
 })
-test('contact form does not send', async ({page}) => {
- await page.goto('/contact'); await expect(page.getByText('This archived form cannot send messages.', {exact:false})).toBeVisible()
- for (const [name,value] of [['name','Jane'],['email','jane@example.com'],['subject','Hello'],['message','Testing']]) await page.locator(`#${name}`).fill(value)
- await page.locator('form button[type=submit]').click(); await expect(page).toHaveURL(/\/contact$/)
+test('contact form opens WhatsApp with safely encoded submitted fields', async ({page}) => {
+ await page.goto('/contact')
+ const values = {name: 'Jane & 李', email: 'jane@example.com', subject: 'Hello? #1', message: 'First line\nSecond & more'}
+ for (const [name, value] of Object.entries(values)) await page.locator(`#${name}`).fill(value)
+ const request = page.waitForRequest(request => request.url().startsWith('https://wa.me/'))
+ await page.route('https://wa.me/**', route => route.abort())
+ await page.locator('form button[type=submit]').click()
+ const url = new URL((await request).url())
+ expect(url.origin + url.pathname).toBe('https://wa.me/6281178711709')
+ expect([...url.searchParams.keys()]).toEqual(['text'])
+ const message = url.searchParams.get('text')!
+ for (const value of Object.values(values)) expect(message).toContain(value)
+})
+
+test('contact form requires valid fields before opening WhatsApp', async ({page}) => {
+ await page.goto('/contact')
+ await page.locator('form button[type=submit]').click()
+ await expect(page.locator('#name')).toBeFocused()
+ await expect(page).toHaveURL(/\/contact$/)
+ await page.locator('#name').fill('Jane')
+ await page.locator('#email').fill('invalid')
+ await page.locator('form button[type=submit]').click()
+ await expect(page.locator('#email')).toBeFocused()
+ await expect(page).toHaveURL(/\/contact$/)
 })
