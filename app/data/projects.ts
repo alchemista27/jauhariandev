@@ -162,7 +162,7 @@ export const projects = [
   },
   {
     title: 'JInventori',
-    image: '/images/jinventori.svg',
+    image: '/images/jinventori-collage.webp',
     alt: 'JInventori',
     category: 'Inventory Management',
     description: 'A web-based inventory management system for tracking warehouse stock and deliveries.',
