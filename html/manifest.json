@@ -1,0 +1,612 @@
+{
+  "site": "https://jauhariandev.my.id",
+  "date": "2026-12-25",
+  "method": "Playwright headless",
+  "scope": "Reachable public internal pages; includes all three Work pagination states",
+  "pages": [
+    {
+      "file": "index.html",
+      "chars": 12301,
+      "source": "https://jauhariandev.my.id/",
+      "pagination": "1"
+    },
+    {
+      "file": "about.html",
+      "chars": 17804,
+      "source": "https://jauhariandev.my.id/about",
+      "pagination": "1"
+    },
+    {
+      "file": "work.html",
+      "chars": 17519,
+      "source": "https://jauhariandev.my.id/work",
+      "pagination": "1"
+    },
+    {
+      "file": "wordpress-themes.html",
+      "chars": 26196,
+      "source": "https://jauhariandev.my.id/wordpress-themes",
+      "pagination": "1"
+    },
+    {
+      "file": "services.html",
+      "chars": 22775,
+      "source": "https://jauhariandev.my.id/services",
+      "pagination": "1"
+    },
+    {
+      "file": "contact.html",
+      "chars": 11088,
+      "source": "https://jauhariandev.my.id/contact",
+      "pagination": "1"
+    },
+    {
+      "file": "work-page-2.html",
+      "chars": 16713,
+      "source": "https://jauhariandev.my.id/work",
+      "pagination": "2"
+    },
+    {
+      "file": "work-page-3.html",
+      "chars": 12585,
+      "source": "https://jauhariandev.my.id/work",
+      "pagination": "3"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+      "file": "assets/logo-jauhariandev.webp",
+      "kind": "image",
+      "bytes": 184248,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/hero-image.webp",
+      "file": "assets/hero-image.webp",
+      "kind": "image",
+      "bytes": 847818,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/quantum-celebes.webp",
+      "file": "assets/quantum-celebes.webp",
+      "kind": "image",
+      "bytes": 48890,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/bina-artha-global.webp",
+      "file": "assets/bina-artha-global.webp",
+      "kind": "image",
+      "bytes": 47800,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/barokah-dunia.webp",
+      "file": "assets/barokah-dunia.webp",
+      "kind": "image",
+      "bytes": 31130,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/foto-septian.webp",
+      "file": "assets/foto-septian.webp",
+      "kind": "image",
+      "bytes": 473864,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/ds-associate-badge.webp",
+      "file": "assets/ds-associate-badge.webp",
+      "kind": "image",
+      "bytes": 125066,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/cover-buku.webp",
+      "file": "assets/cover-buku.webp",
+      "kind": "image",
+      "bytes": 62504,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/sentiment-over-time.webp",
+      "file": "assets/sentiment-over-time.webp",
+      "kind": "image",
+      "bytes": 28112,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/sentiment.webp",
+      "file": "assets/sentiment.webp",
+      "kind": "image",
+      "bytes": 7478,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/tkeo-event-detection.webp",
+      "file": "assets/tkeo-event-detection.webp",
+      "kind": "image",
+      "bytes": 14464,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/ab-test.webp",
+      "file": "assets/ab-test.webp",
+      "kind": "image",
+      "bytes": 8424,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/Paper-Coffee-Bag-Mockup.webp",
+      "file": "assets/Paper-Coffee-Bag-Mockup.webp",
+      "kind": "image",
+      "bytes": 221548,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/salespro.webp",
+      "file": "assets/salespro.webp",
+      "kind": "image",
+      "bytes": 10464,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/superfast.webp",
+      "file": "assets/superfast.webp",
+      "kind": "image",
+      "bytes": 19256,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/muvipro.webp",
+      "file": "assets/muvipro.webp",
+      "kind": "image",
+      "bytes": 31170,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/galepro.webp",
+      "file": "assets/galepro.webp",
+      "kind": "image",
+      "bytes": 15166,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/majalahpro.webp",
+      "file": "assets/majalahpro.webp",
+      "kind": "image",
+      "bytes": 24736,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/newkarma.webp",
+      "file": "assets/newkarma.webp",
+      "kind": "image",
+      "bytes": 26244,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/bloggingpro.webp",
+      "file": "assets/bloggingpro.webp",
+      "kind": "image",
+      "bytes": 23340,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/dlpro.webp",
+      "file": "assets/dlpro.webp",
+      "kind": "image",
+      "bytes": 24038,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/wpberita.webp",
+      "file": "assets/wpberita.webp",
+      "kind": "image",
+      "bytes": 29644,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/vidpro.webp",
+      "file": "assets/vidpro.webp",
+      "kind": "image",
+      "bytes": 28724,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/wpmedia.webp",
+      "file": "assets/wpmedia.webp",
+      "kind": "image",
+      "bytes": 21248,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/journalpress.webp",
+      "file": "assets/journalpress.webp",
+      "kind": "image",
+      "bytes": 26606,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1559136555-9303baea8ebd.jpg",
+      "kind": "image",
+      "bytes": 145334,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1544465544-1b71aee9dfa3?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1544465544-1b71aee9dfa3.jpg",
+      "kind": "image",
+      "bytes": 216440,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1546190255-451a91afc548?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1546190255-451a91afc548.jpg",
+      "kind": "image",
+      "bytes": 8128,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1533750349088-cd871a92f312.jpg",
+      "kind": "image",
+      "bytes": 93522,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1589939705384-5185137a7f0f.jpg",
+      "kind": "image",
+      "bytes": 87878,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1544947950-fa07a98d237f.jpg",
+      "kind": "image",
+      "bytes": 139004,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1589829085413-56de8ae18c73.jpg",
+      "kind": "image",
+      "bytes": 25452,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1460925895917-afdab827c52f.jpg",
+      "kind": "image",
+      "bytes": 50886,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1551288049-bebda4e38f71.jpg",
+      "kind": "image",
+      "bytes": 51988,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1554224155-6726b3ff858f.jpg",
+      "kind": "image",
+      "bytes": 47118,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=800",
+      "file": "assets/photo-1501504905252-473c47e087f8.jpg",
+      "kind": "image",
+      "bytes": 56570,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/full-cover-company-profile.webp",
+      "file": "assets/full-cover-company-profile.webp",
+      "kind": "image",
+      "bytes": 126468,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/pojok-lapangan.webp",
+      "file": "assets/pojok-lapangan.webp",
+      "kind": "image",
+      "bytes": 59672,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/agrobestari.webp",
+      "file": "assets/agrobestari.webp",
+      "kind": "image",
+      "bytes": 96550,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/engaging.webp",
+      "file": "assets/engaging.webp",
+      "kind": "image",
+      "bytes": 19836,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/sisedu-sistem.webp",
+      "file": "assets/sisedu-sistem.webp",
+      "kind": "image",
+      "bytes": 29404,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/sd-it-iqra2.webp",
+      "file": "assets/sd-it-iqra2.webp",
+      "kind": "image",
+      "bytes": 38778,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/projects/property-zscore-analysis.webp",
+      "file": "assets/property-zscore-analysis.webp",
+      "kind": "image",
+      "bytes": 76498,
+      "type": "image/webp",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+      "file": "assets/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+      "kind": "font",
+      "bytes": 48432,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+      "file": "assets/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+      "kind": "font",
+      "bytes": 23260,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+      "file": "assets/0_10c1ut.2qsy.css",
+      "kind": "css",
+      "bytes": 39572,
+      "type": "text/css; charset=utf-8",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+      "file": "assets/icon.jpg",
+      "kind": "image",
+      "bytes": 224549,
+      "type": "image/jpeg",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/443a13e61f4b02a3-s.0q3wgy4yz2s5g.woff2",
+      "file": "assets/443a13e61f4b02a3-s.0q3wgy4yz2s5g.woff2",
+      "kind": "font",
+      "bytes": 14076,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/d8c36f2b672bfde8-s.0u278lk6act2k.woff2",
+      "file": "assets/d8c36f2b672bfde8-s.0u278lk6act2k.woff2",
+      "kind": "font",
+      "bytes": 12896,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/d61a5a70ee333873-s.033f2x0b9tvdm.woff2",
+      "file": "assets/d61a5a70ee333873-s.033f2x0b9tvdm.woff2",
+      "kind": "font",
+      "bytes": 6760,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/277526a3aaac34fe-s.08.1j1s0wxs4n.woff2",
+      "file": "assets/277526a3aaac34fe-s.08.1j1s0wxs4n.woff2",
+      "kind": "font",
+      "bytes": 20188,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/2c55a0e60120577a-s.0bjc5tiuqdqro.woff2",
+      "file": "assets/2c55a0e60120577a-s.0bjc5tiuqdqro.woff2",
+      "kind": "font",
+      "bytes": 25844,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/9c72aa0f40e4eef8-s.0m6w47a4e5dy9.woff2",
+      "file": "assets/9c72aa0f40e4eef8-s.0m6w47a4e5dy9.woff2",
+      "kind": "font",
+      "bytes": 18744,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/ad66f9afd8947f86-s.11u06r12fd6v_.woff2",
+      "file": "assets/ad66f9afd8947f86-s.11u06r12fd6v_.woff2",
+      "kind": "font",
+      "bytes": 11272,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/5476f68d60460930-s.0wxq9webf.ew4.woff2",
+      "file": "assets/5476f68d60460930-s.0wxq9webf.ew4.woff2",
+      "kind": "font",
+      "bytes": 19044,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/2bbe8d2671613f1f-s.067x_6k0k23tk.woff2",
+      "file": "assets/2bbe8d2671613f1f-s.067x_6k0k23tk.woff2",
+      "kind": "font",
+      "bytes": 10280,
+      "type": "font/woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/_next/static/media/1bffadaabf893a1e-s.16ipb6fqu393i.woff2",
+      "file": "assets/1bffadaabf893a1e-s.16ipb6fqu393i.woff2",
+      "kind": "font",
+      "bytes": 85272,
+      "type": "font/woff2",
+      "status": 200
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    "screenshots/home-desktop.png",
+    "screenshots/about-mobile.png"
+  ],
+  "archiveChanges": [
+    "Local resource and navigation URLs",
+    "Next.js scripts and analytics omitted from static view",
+    "Local menu, social menu and pagination support",
+    "Local contact form never sends; chat opens live contact page",
+    "Unused preload links removed to avoid file:// font preload CORS"
+  ],
+  "verification": {
+    "offline": true,
+    "checked": [
+      {
+        "file": "index.html",
+        "imageCount": 5,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "about.html",
+        "imageCount": 4,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "work.html",
+        "imageCount": 7,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "wordpress-themes.html",
+        "imageCount": 13,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "services.html",
+        "imageCount": 13,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "contact.html",
+        "imageCount": 1,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "work-page-2.html",
+        "imageCount": 7,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "work-page-3.html",
+        "imageCount": 4,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      }
+    ],
+    "pagination": {
+      "page2": {
+        "url": "file:///home/akuseptian/project/jauhariandev/html/work-page-2.html",
+        "projects": [
+          "Company Profile Design",
+          "Pojok Lapangan",
+          "Agrobestari",
+          "SISEDU Sistem",
+          "SD IT Iqra 2",
+          "Barokah Dunia"
+        ]
+      },
+      "page3": {
+        "url": "file:///home/akuseptian/project/jauhariandev/html/work-page-3.html",
+        "projects": [
+          "Bina Artha Global",
+          "Quantum Celebes",
+          "Property Price Analysis"
+        ]
+      }
+    },
+    "mobileAbout": "file:///home/akuseptian/project/jauhariandev/html/about.html",
+    "errors": [],
+    "failedRequests": []
+  },
+  "byteCountMeaning": "HTTP response byte count before local URL rewriting; only CSS content was rewritten."
+}

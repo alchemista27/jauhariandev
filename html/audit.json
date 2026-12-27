@@ -1,0 +1,2077 @@
+{
+  "results": [
+    {
+      "url": "https://jauhariandev.my.id/",
+      "title": "Jauharian's Portfolio",
+      "description": "Portfolio of Septian Jauhariansyah - Full Stack Developer & Associate Data Scientist",
+      "canonical": null,
+      "ogTitle": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Crafting digital\nexperiences with a\ngrounded approach."
+        },
+        {
+          "tag": "H2",
+          "text": "Featured Projects"
+        },
+        {
+          "tag": "H3",
+          "text": "Quantum Celebes"
+        },
+        {
+          "tag": "H3",
+          "text": "Bina Artha Global"
+        },
+        {
+          "tag": "H3",
+          "text": "Barokah Dunia"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "VIEW MY WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "ALL PROJECTS →",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "Quantum Celebes\n\nAn export company from Makassar, Indonesia, specializing in commodities such as Turmeric, Butterfly Pea Flower, Coffee, and Cavendish Bananas.\n\nEXPLORE CASE\n→",
+          "href": "https://quantumcelebesagro.com/"
+        },
+        {
+          "text": "Bina Artha Global\n\nA Jakarta-based export company focused on various agricultural commodities, particularly Vanilla, Coffee, and Spices.\n\nEXPLORE CASE\n→",
+          "href": "https://binaarthaglobal.com/"
+        },
+        {
+          "text": "Barokah Dunia\n\nAn export company in Pekan Baru, Indonesia, focusing on Rattan furniture and Banana leaf exports.\n\nEXPLORE CASE\n→",
+          "href": "http://barokahdunia.com/"
+        },
+        {
+          "text": "Let's start a project together.",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "raw": "/logo/logo-jauhariandev.webp",
+          "srcset": null,
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/hero-image.webp",
+          "raw": "/hero-image.webp",
+          "srcset": null,
+          "alt": "Septian Jauhariansyah - Workspace",
+          "width": 4032,
+          "height": 2764,
+          "loading": "auto"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/quantum-celebes.webp",
+          "raw": "/projects/quantum-celebes.webp",
+          "srcset": null,
+          "alt": "Quantum Celebes",
+          "width": 1366,
+          "height": 768,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/bina-artha-global.webp",
+          "raw": "/projects/bina-artha-global.webp",
+          "srcset": null,
+          "alt": "Bina Artha Global",
+          "width": 1366,
+          "height": 768,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/barokah-dunia.webp",
+          "raw": "/projects/barokah-dunia.webp",
+          "srcset": null,
+          "alt": "Barokah Dunia",
+          "width": 1366,
+          "height": 768,
+          "loading": "lazy"
+        }
+      ],
+      "assets": [
+        "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+        "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+        "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+        "https://jauhariandev.my.id/_next/static/chunks/0pqt~8bl3ukh4.js",
+        "https://jauhariandev.my.id/_next/static/chunks/10u3y4bw1ayzs.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0mmsd47xe~1uj.js",
+        "https://jauhariandev.my.id/_next/static/chunks/turbopack-0op2-qpqk-jgg.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0getnx--xxdy9.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0d3shmwh5_nmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0gzcw6h0t9fpb.js",
+        "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+        "https://jauhariandev.my.id/_next/static/chunks/03~yq9q893hmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+        "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+        "https://jauhariandev.my.id/_next/static/chunks/00d.p9zz2jh0..js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "backgrounds": [],
+      "buttons": [
+        {
+          "text": "",
+          "label": "Toggle Menu",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": "Toggle Social Links",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": null,
+          "title": ""
+        }
+      ],
+      "inputs": [],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nCrafting digital\nexperiences with a\ngrounded approach.\n\n\"I build systems that are as precise as a lab experiment and as functional as a field journal.\"\n\nI'm Septian Jauhariansyah, a Full Stack Developer and Associate Data Scientist. Combining analytical precision with creative digital solutions.\n\nVIEW MY WORK\nFIELD NOTE #01\nSELECTED PORTFOLIO\nFeatured Projects\nALL PROJECTS →\nQuantum Celebes\n\nAn export company from Makassar, Indonesia, specializing in commodities such as Turmeric, Butterfly Pea Flower, Coffee, and Cavendish Bananas.\n\nEXPLORE CASE\n→\nBina Artha Global\n\nA Jakarta-based export company focused on various agricultural commodities, particularly Vanilla, Coffee, and Spices.\n\nEXPLORE CASE\n→\nBarokah Dunia\n\nAn export company in Pekan Baru, Indonesia, focusing on Rattan furniture and Banana leaf exports.\n\nEXPLORE CASE\n→\n\nLOOKING FOR COOPERATION?\n\nLet's start a project together.\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB",
+      "dimensions": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "performance": [
+        {
+          "ttfb": 156.9000000001397,
+          "domReady": 213,
+          "load": 215.9000000001397,
+          "bytes": 300
+        }
+      ],
+      "path": "/",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/about",
+      "title": "Jauharian's Portfolio",
+      "description": "Portfolio of Septian Jauhariansyah - Full Stack Developer & Associate Data Scientist",
+      "canonical": null,
+      "ogTitle": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Analytical Mind,\nCreative Heart."
+        },
+        {
+          "tag": "H3",
+          "text": "VITAL STATISTICS"
+        },
+        {
+          "tag": "H2",
+          "text": "Professional Trajectory"
+        },
+        {
+          "tag": "H3",
+          "text": "Full Stack Developer"
+        },
+        {
+          "tag": "H3",
+          "text": "Data Annotation Specialist"
+        },
+        {
+          "tag": "H3",
+          "text": "Data Analyst"
+        },
+        {
+          "tag": "H2",
+          "text": "Accreditation"
+        },
+        {
+          "tag": "H3",
+          "text": "Associate Data Scientist"
+        },
+        {
+          "tag": "H2",
+          "text": "Published Work"
+        },
+        {
+          "tag": "H3",
+          "text": "Statistika Tanpa Ribet Analisis Data Interaktif Menggunakan JupyterLab"
+        },
+        {
+          "tag": "H2",
+          "text": "TECHNICAL ARSENAL"
+        },
+        {
+          "tag": "H2",
+          "text": "ACADEMIC FOUNDATION"
+        },
+        {
+          "tag": "H2",
+          "text": "CONNECT"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "GET THE BOOK",
+          "href": "https://shopee.co.id/Buku-Statistika-Tanpa-Ribet-Analisis-Data-Interaktif-Menggunakan-JupyterLab-i.47498745.45006742595?extraParams=%7B%22display_model_id%22%3A340603778810%2C%22model_selection_logic%22%3A3%7D&sp_atk=f5b163ce-e5ee-4dd7-8ca5-37217b80fa02&xptdk=f5b163ce-e5ee-4dd7-8ca5-37217b80fa02"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "raw": "/logo/logo-jauhariandev.webp",
+          "srcset": null,
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/foto-septian.webp",
+          "raw": "/projects/foto-septian.webp",
+          "srcset": null,
+          "alt": "Septian Jauhariansyah",
+          "width": 2166,
+          "height": 2166,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/ds-associate-badge.webp",
+          "raw": "/projects/ds-associate-badge.webp",
+          "srcset": null,
+          "alt": "Data Scientist Associate Badge",
+          "width": 2160,
+          "height": 2160,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/cover-buku.webp",
+          "raw": "/projects/cover-buku.webp",
+          "srcset": null,
+          "alt": "Statistika Tanpa Ribet Analisis Data Interaktif Menggunakan JupyterLab",
+          "width": 1600,
+          "height": 1133,
+          "loading": "lazy"
+        }
+      ],
+      "assets": [
+        "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+        "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+        "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+        "https://jauhariandev.my.id/_next/static/chunks/0pqt~8bl3ukh4.js",
+        "https://jauhariandev.my.id/_next/static/chunks/10u3y4bw1ayzs.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0mmsd47xe~1uj.js",
+        "https://jauhariandev.my.id/_next/static/chunks/turbopack-0op2-qpqk-jgg.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0getnx--xxdy9.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0d3shmwh5_nmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0gzcw6h0t9fpb.js",
+        "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+        "https://jauhariandev.my.id/_next/static/chunks/03~yq9q893hmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+        "https://jauhariandev.my.id/_next/static/chunks/00d.p9zz2jh0..js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "backgrounds": [],
+      "buttons": [
+        {
+          "text": "",
+          "label": "Toggle Menu",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": "Toggle Social Links",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": null,
+          "title": ""
+        }
+      ],
+      "inputs": [],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nBIOGRAPHICAL SKETCH\nAnalytical Mind,\nCreative Heart.\n\nSeptian Jauhariansyah — Full Stack Developer & Associate Data Scientist bridging the gap between academic precision and digital innovation.\n\nI hold a Master's degree in Chemistry Education with a specialization in Inorganic Chemistry. My journey from lecture halls and laboratories to the forefront of digital technology has been driven by a consistent passion: leveraging analytical workflows to solve complex problems.\n\nToday, I apply the same scientific rigor to data science and full-stack development, building robust systems and extracting actionable insights from complex datasets.\n\nVITAL STATISTICS\n\nBASE\n\nBengkulu, ID\n\nFOCUS\n\nFull Stack & DS\n\nSTACK\n\nPython, JS, R\n\nEXPERIENCE\n\n5+ Years\n\nProfessional Trajectory\nFull Stack Developer\n2026 - PRESENT\n\nSD IT Iqra 2 Kota Bengkulu\n\nLeading the digital transformation of educational infrastructure. Architecting high-performance HRIS systems and school management portals with a mobile-first philosophy.\n\nData Annotation Specialist\n2025 - 2025\n\nOutlier\n\nSubject matter expert in chemical education and technical reasoning. Validating complex AI model responses to ensure logical consistency and scientific accuracy.\n\nData Analyst\n2021 - 2024\n\nFiverr (Global Clients)\n\nEngineering complex data cleaning pipelines for diverse datasets.\nSynthesizing actionable insights through advanced statistical modeling.\nCrafting comprehensive technical reports for international stakeholders.\nAccreditation\nAssociate Data Scientist\n\nISSUED BY DATACAMP\n\nID: DSA0011580921040\n\n\"This certification confirms the professional ability to perform exploratory data analysis, implement statistical modeling, and extract insights using Python and SQL.\"\n\nPublished Work\nStatistika Tanpa Ribet Analisis Data Interaktif Menggunakan JupyterLab\n\nA comprehensive guide for students and researchers to master statistical analysis using the power of Python and JupyterLab, simplifying complex concepts into actionable workflows.\n\nGET THE BOOK\nTECHNICAL ARSENAL\nPython\nR\nSQL\nPandas\nScikit-Learn\nReact\nNext.js\nNode.js\nA/B Testing\nMachine Learning\nACADEMIC FOUNDATION\n\nMaster's in Chemistry Education\n\nUniversitas Pendidikan Indonesia, 2018\n\nBachelor of Science in Chemistry\n\nUniversitas Bengkulu, 2014\n\nCONNECT\n\nseptian.j@gmail.com\n\n+62 811 787 11709\n\n\"The analytical mind is not a vessel to be filled, but a fire to be kindled.\"\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB",
+      "dimensions": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "performance": [
+        {
+          "ttfb": 40,
+          "domReady": 254.0999999998603,
+          "load": 254.19999999995343,
+          "bytes": 9370
+        }
+      ],
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/work",
+      "title": "Jauharian's Portfolio",
+      "description": "Portfolio of Septian Jauhariansyah - Full Stack Developer & Associate Data Scientist",
+      "canonical": null,
+      "ogTitle": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Selected Works"
+        },
+        {
+          "tag": "H3",
+          "text": "US-Iran Conflict Analysis"
+        },
+        {
+          "tag": "H3",
+          "text": "KDMP Sentiment Analysis"
+        },
+        {
+          "tag": "H3",
+          "text": "Engaging"
+        },
+        {
+          "tag": "H3",
+          "text": "TKEO Event Detection"
+        },
+        {
+          "tag": "H3",
+          "text": "A/B Test Project"
+        },
+        {
+          "tag": "H3",
+          "text": "Packaging Design"
+        },
+        {
+          "tag": "H2",
+          "text": "Ready to evolve?"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/us-iran-conflict-analysis"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/koperasi-merahputih-sentiment-analysis"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://engaging-three.vercel.app/"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/tkeo-event-detection"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/ab-test-project"
+        },
+        {
+          "text": "INITIATE CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "raw": "/logo/logo-jauhariandev.webp",
+          "srcset": null,
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/sentiment-over-time.webp",
+          "raw": "/projects/sentiment-over-time.webp",
+          "srcset": null,
+          "alt": "US-Iran Conflict Analysis",
+          "width": 1200,
+          "height": 600,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/sentiment.webp",
+          "raw": "/projects/sentiment.webp",
+          "srcset": null,
+          "alt": "KDMP Sentiment Analysis",
+          "width": 700,
+          "height": 500,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/engaging.webp",
+          "raw": "/projects/engaging.webp",
+          "srcset": null,
+          "alt": "Engaging",
+          "width": 1317,
+          "height": 649,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/tkeo-event-detection.webp",
+          "raw": "/projects/tkeo-event-detection.webp",
+          "srcset": null,
+          "alt": "TKEO Event Detection",
+          "width": 1366,
+          "height": 768,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/ab-test.webp",
+          "raw": "/projects/ab-test.webp",
+          "srcset": null,
+          "alt": "A/B Test Project",
+          "width": 1366,
+          "height": 768,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/Paper-Coffee-Bag-Mockup.webp",
+          "raw": "/projects/Paper-Coffee-Bag-Mockup.webp",
+          "srcset": null,
+          "alt": "Packaging Design",
+          "width": 3811,
+          "height": 2531,
+          "loading": "lazy"
+        }
+      ],
+      "assets": [
+        "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+        "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+        "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+        "https://jauhariandev.my.id/_next/static/chunks/0pqt~8bl3ukh4.js",
+        "https://jauhariandev.my.id/_next/static/chunks/10u3y4bw1ayzs.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0mmsd47xe~1uj.js",
+        "https://jauhariandev.my.id/_next/static/chunks/turbopack-0op2-qpqk-jgg.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0getnx--xxdy9.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0d3shmwh5_nmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+        "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+        "https://jauhariandev.my.id/_next/static/chunks/03~yq9q893hmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0gzcw6h0t9fpb.js",
+        "https://jauhariandev.my.id/_next/static/chunks/00d.p9zz2jh0..js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "backgrounds": [],
+      "buttons": [
+        {
+          "text": "",
+          "label": "Toggle Menu",
+          "title": ""
+        },
+        {
+          "text": "Prev",
+          "label": null,
+          "title": ""
+        },
+        {
+          "text": "1",
+          "label": null,
+          "title": ""
+        },
+        {
+          "text": "2",
+          "label": null,
+          "title": ""
+        },
+        {
+          "text": "3",
+          "label": null,
+          "title": ""
+        },
+        {
+          "text": "Next",
+          "label": null,
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": "Toggle Social Links",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": null,
+          "title": ""
+        }
+      ],
+      "inputs": [],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nCASE ARCHIVE\nSelected Works\n\nAn exploration of digital solutions, from large-scale export logistics to integrated educational ecosystems and creative brand identities.\n\n15\nDATA SCIENCE\nUS-Iran Conflict Analysis\nLaunch Site\n\nThis project uses Natural Language Processing (NLP) to systematically quantify how media organizations aligned with distinct geopolitical blocs (West, Russia, Middle East, Asia) constructed divergent realities of the conflict.\n\n14\nDATA SCIENCE\nKDMP Sentiment Analysis\nLaunch Site\n\nThis project aims to perform Sentiment Analysis on public opinions regarding the launch of the new Indonesian government program, \"Koperasi Desa/Kelurahan Merah Putih\" (KDMP). The data used consists of public comments on the TikTok platform.\n\n13\nSOCIAL COMMERCE\nEngaging\nLaunch Site\n\nA marketplace for social media engagement and branding, monetizing clipping services and engagement for brand owners.\n\n12\nSIGNAL PROCESSING\nTKEO Event Detection\nLaunch Site\n\nA pipeline for detecting events in frequency signals (PMU) using the Teager-Kaiser Energy Operator (TKEO), validated against human-annotated data.\n\n11\nMARKETING ANALYTICS\nA/B Test Project\nLaunch Site\n\nAn analysis of A/B test results for a \"First Month Free\" promotion, aimed at increasing conversions from free to paid subscription plans.\n\n10\nPRODUCT BRANDING\nPackaging Design\n\nCustom packaging design for Roesnature products.\n\nPrev\n1\n2\n3\nNext\nReady to evolve?\n\nIf you have a project that requires both analytical depth and creative execution, let's talk about how we can build it together.\n\nINITIATE CONTACT\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB",
+      "dimensions": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "performance": [
+        {
+          "ttfb": 27.399999999906868,
+          "domReady": 109,
+          "load": 116.19999999995343,
+          "bytes": 6499
+        }
+      ],
+      "path": "/work",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/wordpress-themes",
+      "title": "Jauharian's Portfolio",
+      "description": "Portfolio of Septian Jauhariansyah - Full Stack Developer & Associate Data Scientist",
+      "canonical": null,
+      "ogTitle": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "WordPress Themes"
+        },
+        {
+          "tag": "H3",
+          "text": "SalesPro"
+        },
+        {
+          "tag": "H3",
+          "text": "Superfast"
+        },
+        {
+          "tag": "H3",
+          "text": "MuviPro"
+        },
+        {
+          "tag": "H3",
+          "text": "GalePro"
+        },
+        {
+          "tag": "H3",
+          "text": "MajalahPro"
+        },
+        {
+          "tag": "H3",
+          "text": "NewKarma"
+        },
+        {
+          "tag": "H3",
+          "text": "BloggingPro"
+        },
+        {
+          "tag": "H3",
+          "text": "DLPro"
+        },
+        {
+          "tag": "H3",
+          "text": "WPBerita"
+        },
+        {
+          "tag": "H3",
+          "text": "VidPro"
+        },
+        {
+          "tag": "H3",
+          "text": "WPMedia"
+        },
+        {
+          "tag": "H3",
+          "text": "JurnalPress"
+        },
+        {
+          "tag": "H2",
+          "text": "Find Your Perfect Theme"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=68"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=70"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=72"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=73"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=74"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=77"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=80"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=84"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=96"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=102"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=107"
+        },
+        {
+          "text": "View Theme",
+          "href": "https://member.kentooz.com/aff/go/alchemista27?i=112"
+        },
+        {
+          "text": "CONSULT THEME",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "raw": "/logo/logo-jauhariandev.webp",
+          "srcset": null,
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/salespro.webp",
+          "raw": "/projects/salespro.webp",
+          "srcset": null,
+          "alt": "SalesPro",
+          "width": 755,
+          "height": 474,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/superfast.webp",
+          "raw": "/projects/superfast.webp",
+          "srcset": null,
+          "alt": "Superfast",
+          "width": 787,
+          "height": 459,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/muvipro.webp",
+          "raw": "/projects/muvipro.webp",
+          "srcset": null,
+          "alt": "MuviPro",
+          "width": 759,
+          "height": 443,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/galepro.webp",
+          "raw": "/projects/galepro.webp",
+          "srcset": null,
+          "alt": "GalePro",
+          "width": 751,
+          "height": 463,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/majalahpro.webp",
+          "raw": "/projects/majalahpro.webp",
+          "srcset": null,
+          "alt": "MajalahPro",
+          "width": 782,
+          "height": 463,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/newkarma.webp",
+          "raw": "/projects/newkarma.webp",
+          "srcset": null,
+          "alt": "NewKarma",
+          "width": 754,
+          "height": 451,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/bloggingpro.webp",
+          "raw": "/projects/bloggingpro.webp",
+          "srcset": null,
+          "alt": "BloggingPro",
+          "width": 751,
+          "height": 447,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/dlpro.webp",
+          "raw": "/projects/dlpro.webp",
+          "srcset": null,
+          "alt": "DLPro",
+          "width": 733,
+          "height": 457,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/wpberita.webp",
+          "raw": "/projects/wpberita.webp",
+          "srcset": null,
+          "alt": "WPBerita",
+          "width": 739,
+          "height": 443,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/vidpro.webp",
+          "raw": "/projects/vidpro.webp",
+          "srcset": null,
+          "alt": "VidPro",
+          "width": 752,
+          "height": 451,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/wpmedia.webp",
+          "raw": "/projects/wpmedia.webp",
+          "srcset": null,
+          "alt": "WPMedia",
+          "width": 727,
+          "height": 452,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/journalpress.webp",
+          "raw": "/projects/journalpress.webp",
+          "srcset": null,
+          "alt": "JurnalPress",
+          "width": 783,
+          "height": 424,
+          "loading": "lazy"
+        }
+      ],
+      "assets": [
+        "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+        "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+        "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+        "https://jauhariandev.my.id/_next/static/chunks/0pqt~8bl3ukh4.js",
+        "https://jauhariandev.my.id/_next/static/chunks/10u3y4bw1ayzs.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0mmsd47xe~1uj.js",
+        "https://jauhariandev.my.id/_next/static/chunks/turbopack-0op2-qpqk-jgg.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0getnx--xxdy9.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0d3shmwh5_nmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0gzcw6h0t9fpb.js",
+        "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+        "https://jauhariandev.my.id/_next/static/chunks/03~yq9q893hmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+        "https://jauhariandev.my.id/_next/static/chunks/00d.p9zz2jh0..js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "backgrounds": [],
+      "buttons": [
+        {
+          "text": "",
+          "label": "Toggle Menu",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": "Toggle Social Links",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": null,
+          "title": ""
+        }
+      ],
+      "inputs": [],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nPREMIUM COLLECTION\nWordPress Themes\n\nA premium collection of WordPress themes designed for various needs: from blogs and e-commerce to online media and specialized marketplaces with optimal performance.\n\n01\nSALES & MARKETING\nSalesPro\nView Theme\n\nA WordPress theme built to meet the needs of online sellers, offline businesses, affiliate marketers, and list builders. Expert-level sales web design for internet marketers.\n\n02\nPERFORMANCE & ADSENSE\nSuperfast\nView Theme\n\nFast loading and High CTR AdSense theme. Specifically built to improve website speed and optimize script usage. No jQuery or icon fonts by default.\n\n03\nENTERTAINMENT\nMuviPro\nView Theme\n\n#1 Movie Theme in Indonesia. Full features: ajax infinite scroll, fast loading without jQuery/icon fonts, 4 menu locations, iframe support, download links, and unlimited color options.\n\n04\nBLOG & CONTENT\nGalePro\nView Theme\n\nIncrease CTR with a simple and fast blog design. Fast loading without jQuery/icon fonts, AMP support, multiple banner spots, and custom widgets.\n\n05\nMAGAZINE & NEWS\nMajalahPro\nView Theme\n\nWordPress theme for magazine or news websites. Designed specifically for Indonesian news portals with ajax infinite scroll, fast loading, and AMP support.\n\n06\nMAGAZINE & NEWS\nNewKarma\nView Theme\n\nFull featured: ajax infinite scroll, fast loading without jQuery/icon fonts, side menu with 5 locations, AMP support, and unlimited colors.\n\n07\nBLOG & CONTENT\nBloggingPro\nView Theme\n\nBlog and News theme with a clean and beautiful design. Perfect for bloggers wanting a professional look with optimal performance.\n\n08\nDOWNLOAD & SOFTWARE\nDLPro\nView Theme\n\nModern WordPress theme for download niches. Designed to make it easy for users to find and download high-quality software or applications.\n\n09\nMAGAZINE & NEWS\nWPBerita\nView Theme\n\nWordPress theme for blogs and news with a beautiful, optimal, and fast design. Perfect structure for news content and articles.\n\n10\nVIDEO & ENTERTAINMENT\nVidPro\nView Theme\n\nWordPress theme for video blogs with a clean, powerful, and cool design, especially for YouTubers. Optimal for displaying video content.\n\n11\nMAGAZINE & MEDIA\nWPMedia\nView Theme\n\nCool and colorful theme for personal blogs or news sites. Optimal performance, fast loading, and designed for engaging visual content.\n\n12\nMAGAZINE & NEWS\nJurnalPress\nView Theme\n\nSpecifically designed for blogging, online media, and news portals. Professional and modern with fast loading and multiple header layouts.\n\nFind Your Perfect Theme\n\nEvery theme is designed with optimal performance, full features, and professional support for your website's success.\n\nCONSULT THEME\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB",
+      "dimensions": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "performance": [
+        {
+          "ttfb": 68.70000000018626,
+          "domReady": 112.4000000001397,
+          "load": 116,
+          "bytes": 7752
+        }
+      ],
+      "path": "/wordpress-themes",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/services",
+      "title": "Jauharian's Portfolio",
+      "description": "Portfolio of Septian Jauhariansyah - Full Stack Developer & Associate Data Scientist",
+      "canonical": null,
+      "ogTitle": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Expert Services"
+        },
+        {
+          "tag": "H3",
+          "text": "Company Profile"
+        },
+        {
+          "tag": "H3",
+          "text": "Product Catalog"
+        },
+        {
+          "tag": "H3",
+          "text": "Cafe/Resto Menu"
+        },
+        {
+          "tag": "H3",
+          "text": "Banners & Signage"
+        },
+        {
+          "tag": "H3",
+          "text": "Packaging Design"
+        },
+        {
+          "tag": "H3",
+          "text": "Book Layout"
+        },
+        {
+          "tag": "H3",
+          "text": "Book Cover"
+        },
+        {
+          "tag": "H3",
+          "text": "Business Cards"
+        },
+        {
+          "tag": "H3",
+          "text": "Corporate Website"
+        },
+        {
+          "tag": "H3",
+          "text": "HRIS System"
+        },
+        {
+          "tag": "H3",
+          "text": "Billing System"
+        },
+        {
+          "tag": "H3",
+          "text": "Academic Portal"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Company%20Profile"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Product%20Catalog"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Cafe%2FResto%20Menu"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Banners%20%26%20Signage"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Packaging%20Design"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Book%20Layout"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Book%20Cover"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Business%20Cards"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Corporate%20Website"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20HRIS%20System"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Billing%20System"
+        },
+        {
+          "text": "Inquire Service",
+          "href": "https://wa.me/6281178711709?text=Hello%20Septian,%20I%20am%20interested%20in%20your%20service:%20Academic%20Portal"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "raw": "/logo/logo-jauhariandev.webp",
+          "srcset": null,
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Company Profile",
+          "width": 800,
+          "height": 533,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1544465544-1b71aee9dfa3?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1544465544-1b71aee9dfa3?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Product Catalog",
+          "width": 800,
+          "height": 1200,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1546190255-451a91afc548?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1546190255-451a91afc548?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Cafe/Resto Menu",
+          "width": 800,
+          "height": 800,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Banners & Signage",
+          "width": 800,
+          "height": 533,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Packaging Design",
+          "width": 800,
+          "height": 533,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Book Layout",
+          "width": 800,
+          "height": 1200,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Book Cover",
+          "width": 800,
+          "height": 509,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Business Cards",
+          "width": 800,
+          "height": 509,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Corporate Website",
+          "width": 800,
+          "height": 570,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "HRIS System",
+          "width": 800,
+          "height": 533,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Billing System",
+          "width": 800,
+          "height": 459,
+          "loading": "lazy"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=800",
+          "raw": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=800",
+          "srcset": null,
+          "alt": "Academic Portal",
+          "width": 800,
+          "height": 600,
+          "loading": "lazy"
+        }
+      ],
+      "assets": [
+        "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+        "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+        "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+        "https://jauhariandev.my.id/_next/static/chunks/0pqt~8bl3ukh4.js",
+        "https://jauhariandev.my.id/_next/static/chunks/10u3y4bw1ayzs.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0mmsd47xe~1uj.js",
+        "https://jauhariandev.my.id/_next/static/chunks/turbopack-0op2-qpqk-jgg.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0getnx--xxdy9.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0d3shmwh5_nmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0gzcw6h0t9fpb.js",
+        "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+        "https://jauhariandev.my.id/_next/static/chunks/03~yq9q893hmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+        "https://jauhariandev.my.id/_next/static/chunks/00d.p9zz2jh0..js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "backgrounds": [],
+      "buttons": [
+        {
+          "text": "",
+          "label": "Toggle Menu",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": "Toggle Social Links",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": null,
+          "title": ""
+        }
+      ],
+      "inputs": [],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nSTRATEGIC OFFERINGS\nExpert Services\n\nFrom precise graphic design to complex enterprise software systems, I provide tailored digital solutions designed to accelerate your business growth.\n\nBRAND IDENTITY\nCompany Profile\n\nCreating professional and high-impact company profiles to strengthen your brand identity for investors and clients.\n\nInquire Service\nVISUAL COMMERCE\nProduct Catalog\n\nAesthetically pleasing and informative product catalog designs to effectively showcase your inventory.\n\nInquire Service\nCULINARY DESIGN\nCafe/Resto Menu\n\nAppetizing menu designs that reflect the unique concept of your culinary business with a modern touch.\n\nInquire Service\nMARKETING MATERIAL\nBanners & Signage\n\nHigh-visibility promotional materials for both physical displays and aggressive digital campaigns.\n\nInquire Service\nPACKAGING ENGINEERING\nPackaging Design\n\nFunctional, secure, and attractive product packaging designs to increase retail value and appeal.\n\nInquire Service\nEDITORIAL DESIGN\nBook Layout\n\nProfessional layout and book cover designs that capture the essence of stories for authors and independent publishers.\n\nInquire Service\nEDITORIAL DESIGN\nBook Cover\n\nIconic book cover designs to give your readers an unforgettable first impression.\n\nInquire Service\nNETWORKING\nBusiness Cards\n\nExclusive business cards that reflect the professionalism and unique character of your brand.\n\nInquire Service\nFULL STACK DEV\nCorporate Website\n\nModern, responsive, and SEO-friendly corporate websites built with Next.js technology for maximum performance.\n\nInquire Service\nENTERPRISE SOLUTIONS\nHRIS System\n\nCustom internal management systems for operational efficiency, HR management, and accurate financial tracking.\n\nInquire Service\nENTERPRISE SOLUTIONS\nBilling System\n\nPrecise automated billing and financial management for medium to large scale businesses.\n\nInquire Service\nEDUCATION TECH\nAcademic Portal\n\nIntegrated digital solutions for schools and educational institutions to automate administration and academic processes.\n\nInquire Service\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB",
+      "dimensions": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "performance": [
+        {
+          "ttfb": 29.5,
+          "domReady": 90.79999999981374,
+          "load": 96.5,
+          "bytes": 7503
+        }
+      ],
+      "path": "/services",
+      "status": 200
+    },
+    {
+      "url": "https://jauhariandev.my.id/contact",
+      "title": "Jauharian's Portfolio",
+      "description": "Portfolio of Septian Jauhariansyah - Full Stack Developer & Associate Data Scientist",
+      "canonical": null,
+      "ogTitle": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Let's Connect"
+        },
+        {
+          "tag": "H2",
+          "text": "Direct Channels"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "Secure WhatsApp Line",
+          "href": "https://wa.me/6281178711709"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "raw": "/logo/logo-jauhariandev.webp",
+          "srcset": null,
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048,
+          "loading": "lazy"
+        }
+      ],
+      "assets": [
+        "https://jauhariandev.my.id/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+        "https://jauhariandev.my.id/_next/static/media/8c920c2e27a65459-s.p.0_k.l0wbjlg7m.woff2",
+        "https://jauhariandev.my.id/_next/static/chunks/0_10c1ut.2qsy.css",
+        "https://jauhariandev.my.id/_next/static/chunks/0pqt~8bl3ukh4.js",
+        "https://jauhariandev.my.id/_next/static/chunks/10u3y4bw1ayzs.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0mmsd47xe~1uj.js",
+        "https://jauhariandev.my.id/_next/static/chunks/turbopack-0op2-qpqk-jgg.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0getnx--xxdy9.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0d3shmwh5_nmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+        "https://jauhariandev.my.id/icon.jpg?icon.14l8nw9~23fjh.jpg",
+        "https://jauhariandev.my.id/_next/static/chunks/03~yq9q893hmn.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0gzcw6h0t9fpb.js",
+        "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+        "https://jauhariandev.my.id/_next/static/chunks/00d.p9zz2jh0..js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "backgrounds": [],
+      "buttons": [
+        {
+          "text": "",
+          "label": "Toggle Menu",
+          "title": ""
+        },
+        {
+          "text": "SEND TRANSMISSION",
+          "label": null,
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": "Toggle Social Links",
+          "title": ""
+        },
+        {
+          "text": "",
+          "label": null,
+          "title": ""
+        }
+      ],
+      "inputs": [
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "name",
+          "id": "name",
+          "placeholder": "E.g. John Doe",
+          "labels": [
+            "FULL NAME"
+          ],
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "email",
+          "name": "email",
+          "id": "email",
+          "placeholder": "john@example.com",
+          "labels": [
+            "EMAIL ADDRESS"
+          ],
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "subject",
+          "id": "subject",
+          "placeholder": "How can I help you?",
+          "labels": [
+            "SUBJECT MATTER"
+          ],
+          "required": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "name": "message",
+          "id": "message",
+          "placeholder": "Provide as much context as possible...",
+          "labels": [
+            "DETAILED MESSAGE"
+          ],
+          "required": true
+        }
+      ],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nCOMMUNICATION LINE\nLet's Connect\n\nWhether you have a specific project inquiry or just want to discuss potential analytical workflows, I am always open to professional dialogue.\n\nFULL NAME\nEMAIL ADDRESS\nSUBJECT MATTER\nDETAILED MESSAGE\nSEND TRANSMISSION\nDirect Channels\n\nINSTANT MESSAGING\n\nSecure WhatsApp Line\n\nELECTRONIC MAIL\n\nseptian.j@gmail.com\n\nOPERATIONAL HQ\n\nBengkulu, Indonesia\n\nQUICK RESPONSE POLICY\n\nI prioritize inquiries that provide clear context and objectives. Expect a response within 24-48 business hours.\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB",
+      "dimensions": {
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "performance": [
+        {
+          "ttfb": 31,
+          "domReady": 71.60000000009313,
+          "load": 78.5,
+          "bytes": 6097
+        }
+      ],
+      "path": "/contact",
+      "status": 200
+    }
+  ],
+  "remaining": [],
+  "pagination": [
+    {
+      "file": "work.html",
+      "path": "/work",
+      "pagination": "1",
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/sentiment-over-time.webp",
+          "alt": "US-Iran Conflict Analysis",
+          "width": 1200,
+          "height": 600
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/sentiment.webp",
+          "alt": "KDMP Sentiment Analysis",
+          "width": 700,
+          "height": 500
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/engaging.webp",
+          "alt": "Engaging",
+          "width": 1317,
+          "height": 649
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/tkeo-event-detection.webp",
+          "alt": "TKEO Event Detection",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/ab-test.webp",
+          "alt": "A/B Test Project",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/Paper-Coffee-Bag-Mockup.webp",
+          "alt": "Packaging Design",
+          "width": 3811,
+          "height": 2531
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Selected Works"
+        },
+        {
+          "tag": "H3",
+          "text": "US-Iran Conflict Analysis"
+        },
+        {
+          "tag": "H3",
+          "text": "KDMP Sentiment Analysis"
+        },
+        {
+          "tag": "H3",
+          "text": "Engaging"
+        },
+        {
+          "tag": "H3",
+          "text": "TKEO Event Detection"
+        },
+        {
+          "tag": "H3",
+          "text": "A/B Test Project"
+        },
+        {
+          "tag": "H3",
+          "text": "Packaging Design"
+        },
+        {
+          "tag": "H2",
+          "text": "Ready to evolve?"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/us-iran-conflict-analysis"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/koperasi-merahputih-sentiment-analysis"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://engaging-three.vercel.app/"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/tkeo-event-detection"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/ab-test-project"
+        },
+        {
+          "text": "INITIATE CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nCASE ARCHIVE\nSelected Works\n\nAn exploration of digital solutions, from large-scale export logistics to integrated educational ecosystems and creative brand identities.\n\n15\nDATA SCIENCE\nUS-Iran Conflict Analysis\nLaunch Site\n\nThis project uses Natural Language Processing (NLP) to systematically quantify how media organizations aligned with distinct geopolitical blocs (West, Russia, Middle East, Asia) constructed divergent realities of the conflict.\n\n14\nDATA SCIENCE\nKDMP Sentiment Analysis\nLaunch Site\n\nThis project aims to perform Sentiment Analysis on public opinions regarding the launch of the new Indonesian government program, \"Koperasi Desa/Kelurahan Merah Putih\" (KDMP). The data used consists of public comments on the TikTok platform.\n\n13\nSOCIAL COMMERCE\nEngaging\nLaunch Site\n\nA marketplace for social media engagement and branding, monetizing clipping services and engagement for brand owners.\n\n12\nSIGNAL PROCESSING\nTKEO Event Detection\nLaunch Site\n\nA pipeline for detecting events in frequency signals (PMU) using the Teager-Kaiser Energy Operator (TKEO), validated against human-annotated data.\n\n11\nMARKETING ANALYTICS\nA/B Test Project\nLaunch Site\n\nAn analysis of A/B test results for a \"First Month Free\" promotion, aimed at increasing conversions from free to paid subscription plans.\n\n10\nPRODUCT BRANDING\nPackaging Design\n\nCustom packaging design for Roesnature products.\n\nPrev\n1\n2\n3\nNext\nReady to evolve?\n\nIf you have a project that requires both analytical depth and creative execution, let's talk about how we can build it together.\n\nINITIATE CONTACT\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB"
+    },
+    {
+      "file": "work-page-2.html",
+      "path": "/work",
+      "pagination": "2",
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/full-cover-company-profile.webp",
+          "alt": "Company Profile Design",
+          "width": 3000,
+          "height": 2250
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/pojok-lapangan.webp",
+          "alt": "Pojok Lapangan",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/agrobestari.webp",
+          "alt": "Agrobestari",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/sisedu-sistem.webp",
+          "alt": "SISEDU Sistem",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/sd-it-iqra2.webp",
+          "alt": "SD IT Iqra 2",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/barokah-dunia.webp",
+          "alt": "Barokah Dunia",
+          "width": 1366,
+          "height": 768
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Selected Works"
+        },
+        {
+          "tag": "H3",
+          "text": "Company Profile Design"
+        },
+        {
+          "tag": "H3",
+          "text": "Pojok Lapangan"
+        },
+        {
+          "tag": "H3",
+          "text": "Agrobestari"
+        },
+        {
+          "tag": "H3",
+          "text": "SISEDU Sistem"
+        },
+        {
+          "tag": "H3",
+          "text": "SD IT Iqra 2"
+        },
+        {
+          "tag": "H3",
+          "text": "Barokah Dunia"
+        },
+        {
+          "tag": "H2",
+          "text": "Ready to evolve?"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://sisedu.vercel.app/"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://sditiqra2.vercel.app/"
+        },
+        {
+          "text": "Launch Site",
+          "href": "http://barokahdunia.com/"
+        },
+        {
+          "text": "INITIATE CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nCASE ARCHIVE\nSelected Works\n\nAn exploration of digital solutions, from large-scale export logistics to integrated educational ecosystems and creative brand identities.\n\n09\nCREATIVE DESIGN\nCompany Profile Design\n\nProfessional Company Profile design for Quantum Celebes Agro.\n\n08\nNEWS & MEDIA\nPojok Lapangan\n\nA sports news portal, with a primary focus on Badminton.\n\n07\nCOMMERCE PORTAL\nAgrobestari\n\nA company from Bengkulu, Indonesia, specializing in coconut shell charcoal trading.\n\n06\nHRIS & ACADEMIC ERP\nSISEDU Sistem\nLaunch Site\n\nAn integrated information system for educational institutions, managing everything from class schedules and student enrollment to monthly payments, employee attendance, and academic reports.\n\n05\nEDUCATIONAL PLATFORM\nSD IT Iqra 2\nLaunch Site\n\nAn Integrated Islamic School offering a curriculum that combines Islamic values with general education to foster spiritually and intellectually capable generations.\n\n04\nSUSTAINABLE E-COMMERCE\nBarokah Dunia\nLaunch Site\n\nAn export company in Pekan Baru, Indonesia, focusing on Rattan furniture and Banana leaf exports.\n\nPrev\n1\n2\n3\nNext\nReady to evolve?\n\nIf you have a project that requires both analytical depth and creative execution, let's talk about how we can build it together.\n\nINITIATE CONTACT\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB"
+    },
+    {
+      "file": "work-page-3.html",
+      "path": "/work",
+      "pagination": "3",
+      "images": [
+        {
+          "src": "https://jauhariandev.my.id/logo/logo-jauhariandev.webp",
+          "alt": "Jauhariandev Logo",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/bina-artha-global.webp",
+          "alt": "Bina Artha Global",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/quantum-celebes.webp",
+          "alt": "Quantum Celebes",
+          "width": 1366,
+          "height": 768
+        },
+        {
+          "src": "https://jauhariandev.my.id/projects/property-zscore-analysis.webp",
+          "alt": "Property Price Analysis",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Selected Works"
+        },
+        {
+          "tag": "H3",
+          "text": "Bina Artha Global"
+        },
+        {
+          "tag": "H3",
+          "text": "Quantum Celebes"
+        },
+        {
+          "tag": "H3",
+          "text": "Property Price Analysis"
+        },
+        {
+          "tag": "H2",
+          "text": "Ready to evolve?"
+        }
+      ],
+      "links": [
+        {
+          "text": "JAUHARIANDEV",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "HOME",
+          "href": "https://jauhariandev.my.id/"
+        },
+        {
+          "text": "ABOUT",
+          "href": "https://jauhariandev.my.id/about"
+        },
+        {
+          "text": "WORK",
+          "href": "https://jauhariandev.my.id/work"
+        },
+        {
+          "text": "WORDPRESS THEMES",
+          "href": "https://jauhariandev.my.id/wordpress-themes"
+        },
+        {
+          "text": "SERVICES",
+          "href": "https://jauhariandev.my.id/services"
+        },
+        {
+          "text": "CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://binaarthaglobal.com/"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://quantumcelebesagro.com/"
+        },
+        {
+          "text": "Launch Site",
+          "href": "https://github.com/alchemista27/proprety-price-analysis-wpca"
+        },
+        {
+          "text": "INITIATE CONTACT",
+          "href": "https://jauhariandev.my.id/contact"
+        },
+        {
+          "text": "LINKEDIN",
+          "href": "https://www.linkedin.com/in/aku-septian/"
+        },
+        {
+          "text": "THREADS",
+          "href": "https://www.threads.com/@jauharian.dev"
+        },
+        {
+          "text": "INSTAGRAM",
+          "href": "https://www.instagram.com/jauharian.data/"
+        },
+        {
+          "text": "GITHUB",
+          "href": "https://github.com/alchemista27"
+        }
+      ],
+      "text": "JAUHARIANDEV\nHOME\nABOUT\nWORK\nWORDPRESS THEMES\nSERVICES\nCONTACT\nCASE ARCHIVE\nSelected Works\n\nAn exploration of digital solutions, from large-scale export logistics to integrated educational ecosystems and creative brand identities.\n\n03\nFINANCIAL SYSTEMS\nBina Artha Global\nLaunch Site\n\nA Jakarta-based export company focused on various agricultural commodities, particularly Vanilla, Coffee, and Spices.\n\n02\nEXPORT TECHNOLOGY\nQuantum Celebes\nLaunch Site\n\nAn export company from Makassar, Indonesia, specializing in commodities such as Turmeric, Butterfly Pea Flower, Coffee, and Cavendish Bananas.\n\n01\nFINANCIAL DATA SCIENCE\nProperty Price Analysis\nLaunch Site\n\nA Cheap/Rich analysis system using Weighted Principal Component Analysis (WPCA) to identify overvalued and undervalued property sectors through Z-score normalization.\n\nPrev\n1\n2\n3\nNext\nReady to evolve?\n\nIf you have a project that requires both analytical depth and creative execution, let's talk about how we can build it together.\n\nINITIATE CONTACT\n\n© 2026 Jauhariandev. All rights reserved.\n\nLINKEDIN\nTHREADS\nINSTAGRAM\nGITHUB"
+    }
+  ],
+  "mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "menuNavigationPassed": true,
+    "widths": {
+      "/": 390,
+      "/about": 430,
+      "/work": 390,
+      "/wordpress-themes": 390,
+      "/services": 390,
+      "/contact": 390
+    },
+    "aboutOverflowElement": {
+      "tag": "h2",
+      "text": "Professional Trajectory",
+      "width": 405.546875,
+      "right": 429.546875,
+      "class": "text-4xl text-primary font-h1 shrink-0"
+    }
+  },
+  "endpointChecks": {
+    "/robots.txt": 200,
+    "/sitemap.xml": 404
+  },
+  "contact": {
+    "implementation": "mailto",
+    "script": "https://jauhariandev.my.id/_next/static/chunks/11kh_ycuh348j.js",
+    "submissionTested": false
+  },
+  "console": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "scriptImageInventory": [
+    {
+      "script": "https://jauhariandev.my.id/_next/static/chunks/0a6kk56wvbijy.js",
+      "images": [
+        "/logo/logo-jauhariandev.webp"
+      ]
+    },
+    {
+      "script": "https://jauhariandev.my.id/_next/static/chunks/0n76-_x_4h0cm.js",
+      "images": [
+        "/projects/property-zscore-analysis.webp",
+        "/projects/quantum-celebes.webp",
+        "/projects/bina-artha-global.webp",
+        "/projects/barokah-dunia.webp",
+        "/projects/sd-it-iqra2.webp",
+        "/projects/sisedu-sistem.webp",
+        "/projects/agrobestari.webp",
+        "/projects/pojok-lapangan.webp",
+        "/projects/full-cover-company-profile.webp",
+        "/projects/Paper-Coffee-Bag-Mockup.webp",
+        "/projects/ab-test.webp",
+        "/projects/tkeo-event-detection.webp",
+        "/projects/engaging.webp",
+        "/projects/sentiment.webp",
+        "/projects/sentiment-over-time.webp"
+      ]
+    }
+  ],
+  "typography": {
+    "page": "/about",
+    "computedBodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "computedHeadingFont": "same as body",
+    "computedFontH1Variable": "",
+    "computedFontBodyVariable": "",
+    "sourceFontVariablesAvailableOnBody": true
+  },
+  "localVerification": {
+    "offline": true,
+    "checked": [
+      {
+        "file": "index.html",
+        "imageCount": 5,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "about.html",
+        "imageCount": 4,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "work.html",
+        "imageCount": 7,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "wordpress-themes.html",
+        "imageCount": 13,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "services.html",
+        "imageCount": 13,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "contact.html",
+        "imageCount": 1,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "work-page-2.html",
+        "imageCount": 7,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      },
+      {
+        "file": "work-page-3.html",
+        "imageCount": 4,
+        "brokenImages": [],
+        "externalResources": [],
+        "viewerLoaded": true
+      }
+    ],
+    "pagination": {
+      "page2": {
+        "url": "file:///home/akuseptian/project/jauhariandev/html/work-page-2.html",
+        "projects": [
+          "Company Profile Design",
+          "Pojok Lapangan",
+          "Agrobestari",
+          "SISEDU Sistem",
+          "SD IT Iqra 2",
+          "Barokah Dunia"
+        ]
+      },
+      "page3": {
+        "url": "file:///home/akuseptian/project/jauhariandev/html/work-page-3.html",
+        "projects": [
+          "Bina Artha Global",
+          "Quantum Celebes",
+          "Property Price Analysis"
+        ]
+      }
+    },
+    "mobileAbout": "file:///home/akuseptian/project/jauhariandev/html/about.html",
+    "errors": [],
+    "failedRequests": []
+  }
+}
