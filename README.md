@@ -19,7 +19,11 @@ npm run generate
 
 ## Deployment
 
-Run `npm run generate` to produce a static site in `.output/public/`, then deploy that directory to a static host. `npm run build` instead produces a Node server build; use `npm run preview` to preview a build locally. The generated `public/_redirects` contains Netlify-compatible 301 rules for the eight old `.html` URLs. Hosts that do not interpret `_redirects` require equivalent host-specific redirect rules; a generic static file server does not implement them. Verify redirects after deployment.
+On Vercel, import the repository root as a **Nuxt** project, not Next.js. `vercel.json` selects the `nuxtjs` framework preset and configures 301 redirects for the eight legacy `.html` URLs. Use the default Nuxt build settings and a Node version supported by the locked dependencies (see Development). Check the Vercel project settings for overrides if the build fails, and consult the build logs for the actual error. Verify each redirect on the deployed site.
+
+For a local Vercel build, install the Vercel CLI, run `vercel pull` to retrieve the target project's settings, and then run `vercel build`. These commands require a linked Vercel project and authentication; `vercel build` alone does not deploy.
+
+Alternatively, run `npm run generate` to produce a static site in `.output/public/` for a static host. `npm run build` instead produces a server build; use `npm run preview` to preview a build locally. `public/_redirects` contains Netlify-compatible 301 rules for the same legacy URLs; keep it and `vercel.json` in sync when changing redirects. Other hosts may require equivalent host-specific rules; a generic static file server does not implement them.
 
 ## Contact and source archive
 

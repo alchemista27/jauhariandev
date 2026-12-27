@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nuxtjs",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/about.html", "destination": "/about", "statusCode": 301 },
+    { "source": "/work.html", "destination": "/work", "statusCode": 301 },
+    { "source": "/work-page-2.html", "destination": "/work/page/2", "statusCode": 301 },
+    { "source": "/work-page-3.html", "destination": "/work/page/3", "statusCode": 301 },
+    { "source": "/wordpress-themes.html", "destination": "/wordpress-themes", "statusCode": 301 },
+    { "source": "/services.html", "destination": "/services", "statusCode": 301 },
+    { "source": "/contact.html", "destination": "/contact", "statusCode": 301 }
+  ]
+}
